@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Visual Guard",
+  "version": "0.1.0",
+  "description": "Расширение для визуального контроля веб-интерфейсов",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Visual Guard"
+  },
+  "permissions": ["activeTab", "tabs", "storage"],
+  "host_permissions": ["http://127.0.0.1:8000/*", "http://localhost:8000/*"]
+}
